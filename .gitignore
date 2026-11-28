@@ -1,0 +1,10 @@
+# Compiled Java files
+*.class
+
+# MySQL driver jar
+*.jar
+
+# VS Code and system files
+.vscode/
+.DS_Store
+Thumbs.db
